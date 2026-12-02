@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **Askalon08/Askalon08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,7 +12,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# Hallo, ich bin Ahmet 👋
+# Hallo, ich bin Ahmet
 
 Informatiker (B.Sc., Universität Osnabrück) mit Fokus auf **Softwareentwicklung, Robotik und Mixed Reality**.
 
