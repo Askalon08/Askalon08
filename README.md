@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hallo, ich bin Ahmet 👋
+
+Informatiker (B.Sc., Universität Osnabrück) mit Fokus auf **Softwareentwicklung, Robotik und Mixed Reality**.
+
+- 🎓 Bachelorarbeit: Mixed-Reality-Umgebung für Robot-in-the-Loop-Simulationen
+- 💻 Sprachen: Java · C# · C++ · Python · SQL
+- 🛠️ Tools: Unity · Linux · Git
+- 🔍 Aktuell auf der Suche nach meinem Einstieg in die Softwareentwicklung
+
+📫 [LinkedIn](https://www.linkedin.com/in/ahmet-tayyib-celik-087529452/)
